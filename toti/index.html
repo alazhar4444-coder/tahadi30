@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>توتي</title>
+<meta name="theme-color" content="#FFF0F5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="توتي">
+<link rel="apple-touch-icon" href="icon-180.png?v=1">
+<link rel="icon" href="icon-180.png?v=1">
+<link rel="manifest" href="manifest.webmanifest?v=1">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<div class="bgblobs"><i></i><i></i><i></i></div>
+<div id="splash">
+  <div class="sp-berry"><img src="icon-512.png?v=1" alt=""></div>
+  <h1>توتي</h1>
+  <p>صديقتك الصغيرة للماي والأكل الصحي 🍓</p>
+  <div class="sp-h"><i>💗</i><i>💧</i><i>🌸</i><i>✨</i><i>💗</i></div>
+</div>
+<main id="view"></main>
+<nav id="tabs">
+  <button data-tab="home" class="on"><span>🍓</span>توتي</button>
+  <button data-tab="food"><span>🥗</span>أكلي</button>
+  <button data-tab="habits"><span>🌸</span>عاداتي</button>
+  <button data-tab="rem"><span>⏰</span>تذكيراتي</button>
+</nav>
+<div id="sheet" hidden><div class="sheet-bg"></div><div class="sheet-card" id="sheetBody"></div></div>
+<div id="toast"></div>
+<div id="banner"></div>
+<script>setTimeout(function(){var s=document.getElementById('splash');s.classList.add('out');setTimeout(function(){s.remove()},700)},2300);</script>
+<script src="three.min.js?v=1"></script>
+<script src="berry3d.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
