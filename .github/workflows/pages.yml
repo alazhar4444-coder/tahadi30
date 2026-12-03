@@ -36,6 +36,7 @@ jobs:
           cp -r monasiq _site/monasiq
           cp -r wamda _site/wamda
           cp -r toti _site/toti
+          cp -r qaada _site/qaada
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
